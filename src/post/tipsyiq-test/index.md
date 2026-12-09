@@ -56,7 +56,7 @@ TipsyIQ ist in unter einer Minute startklar, ohne App und ohne Konto, und hält 
 
 <h2 id="was-ist-tipsyiq">Was ist TipsyIQ?</h2>
 
-TipsyIQ ist ein Trinkspiel, das komplett im Browser läuft. Eine Person erstellt ein Spiel und bekommt einen fünfstelligen Beitrittscode. Alle anderen öffnen <a href="https://play.tipsyiq.com/" target="_blank" rel="sponsored noopener">play.tipsyiq.com</a> am eigenen Handy, geben den Code ein und sind dabei.
+TipsyIQ ist ein Trinkspiel, das komplett im Browser läuft. Eine Person erstellt ein Spiel und bekommt einen fünfstelligen Beitrittscode. Alle anderen öffnen <a href="https://play.tipsyiq.com/" target="_blank" rel="sponsored nofollow noopener">play.tipsyiq.com</a> am eigenen Handy, geben den Code ein und sind dabei.
 
 Danach spielt die App Runde für Runde eine Frage aus: ein Quiz, eine Schätzfrage, eine Abstimmung oder eine Aufgabe. Wer verliert, trinkt die angezeigten Schlücke, und das Handy rechnet mit. Wer lieber am Bildschirm mit Freunden auf Distanz spielt, findet weitere Ideen bei unseren [Trinkspielen online]({{ '/post/trinkspiele-online/' | url }}).
 
@@ -152,4 +152,4 @@ Unser Tipp: TipsyIQ zum Warmwerden am Handy, danach ab an den Tisch. Wer dort [B
 
 Bitte trinkt verantwortungsvoll. TipsyIQ ist ab 18 und lässt sich mit Strafpunkten auch ganz ohne Alkohol spielen.
 
-**Gesamtnote: 4,2 von 5.** <a href="https://play.tipsyiq.com/" target="_blank" rel="sponsored noopener">Hier geht's zu TipsyIQ</a>.
+**Gesamtnote: 4,2 von 5.** <a href="https://play.tipsyiq.com/" target="_blank" rel="sponsored nofollow noopener">Hier geht's zu TipsyIQ</a>.
